@@ -2,6 +2,10 @@
 
 # Laravel Rust Help Desk
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-help-desk?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-help-desk/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-help-desk/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-help-desk/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-help-desk?style=flat-square)](LICENSE.md)
+
 Help desk and ticketing for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - **Tickets** with reference numbers (`HD-00042`), status rules, priorities, assignment and watchers.
