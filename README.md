@@ -25,7 +25,7 @@ Rust port of the core of [jeffersongoncalves/laravel-help-desk](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-help-desk = "0.2"
+jeffersongoncalves-laravel-rust-help-desk = "0.2"
 ```
 
 ```rust

@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-help-desk"
+name = "jeffersongoncalves-laravel-rust-help-desk"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Help desk and ticketing for Laravel for Rust: tickets, comments, 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-help-desk"
 keywords = ["laravel", "help-desk", "tickets", "support", "sla"]
+
+[lib]
+name = "laravel_rust_help_desk"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
